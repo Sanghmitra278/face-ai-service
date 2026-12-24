@@ -1,16 +1,14 @@
 # Face AI Service
 
-<<<<<<< Updated upstream
 A computer vision-based REST API service designed for facial recognition, identity verification, employee registration and attendance management.
 
 ## Overview
-=======
+
 A Python-based Face AI service for face detection, face recognition, and facial feature extraction. The service provides AI-powered face processing capabilities that can be integrated with mobile applications, web applications, or backend systems through APIs.
->>>>>>> Stashed changes
+
 
 The platform provides biometric processing capabilities through a centralised backend service that can be integrated with mobile, web and enterprise applications.
 
-<<<<<<< Updated upstream
 ## Key Features
 
 - Employee registration and management
